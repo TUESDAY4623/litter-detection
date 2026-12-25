@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+runs/
+datasets/
+*.pt
+*.onnx
+.idea/
+.vscode/
+Thumbs.db

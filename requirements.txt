@@ -3,3 +3,6 @@ roboflow
 yt-dlp
 pyyaml
 opencv-python
+python-dotenv
+Pillow
+customtkinter

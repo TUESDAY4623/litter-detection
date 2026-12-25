@@ -13,6 +13,11 @@ def main():
 
     # 1. Dataset Setup & Training
     if args.mode in ["train", "full"]:
+        if not ROBOFLOW_API_KEY:
+            print("[ERROR] ROBOFLOW_API_KEY is not set.")
+            print("        Set it as an environment variable or in a .env file")
+            print("        (see .env.example). Get a key at https://app.roboflow.com")
+            return
         print("--- Step 1: Dataset Setup & Training ---")
         
         # Check for GPU
